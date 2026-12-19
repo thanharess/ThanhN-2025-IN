@@ -296,7 +296,7 @@ Namespace ToolInventor2025.Assembly.Buttons.Part
                 ' Khoảng cách tách nút X khỏi ô tìm kiếm (đổi 14 thành 20/24 nếu muốn xa hơn)
                 Dim pnlSpacer As New Panel()
                 pnlSpacer.Dock = DockStyle.Right
-                pnlSpacer.Width = 3
+                pnlSpacer.Width = 4
                 pnlSpacer.BackColor = SystemColors.Control
 
                 Dim txtSearch As New System.Windows.Forms.TextBox()
