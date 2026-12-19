@@ -45,6 +45,8 @@ Namespace ToolInventor2025.Assembly.Buttons.Part
                     Ass_Part_9.OnExecute(Context)
                 Case 5
                     Ass_Part_8.OnExecute(Context)
+                Case 6
+                    Ass_Part_10.OnExecute(Context)
             End Select
         End Sub
 
@@ -104,6 +106,7 @@ Namespace ToolInventor2025.Assembly.Buttons.Part
                 AddMenuButton(form, "Xoá màu ghi đè lên part", 3, y) : y += BTN_H + BTN_GAP
                 AddMenuButton(form, "Thay màu part", 4, y) : y += BTN_H + BTN_GAP
                 AddMenuButton(form, "Thông số part", 5, y) : y += BTN_H + BTN_GAP
+                AddMenuButton(form, "Chỉnh sửa Parameters part", 6, y) : y += BTN_H + BTN_GAP
 
                 '─── NÚT HỦY ───
                 Dim btnCancel As New Button()

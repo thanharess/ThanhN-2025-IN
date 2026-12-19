@@ -355,7 +355,7 @@ Namespace ToolInventor2025
             ''    buttonsList.Add(assemblyBtn7)
 
             Dim assemblyBtn8 As ButtonDefinition = controlDefs.AddButtonDefinition("Com", "ToolInventor2025_Assembly_Btn8", CommandTypesEnum.kShapeEditCmdType, addInClientID, Nothing,
-                                                                                   "Thay đổi vật liệu, màu, đơn vị part, thông số part", ass1SmallIcon8, ass1LargeIcon8)
+                                                                                   "Ẩn", ass1SmallIcon8, ass1LargeIcon8)
             '     AddHandler assemblyBtn8.OnExecute, AddressOf Assembly.Buttons.Part.Ass_LG_SheetMetal.OnExecute
             '     buttonsList.Add(assemblyBtn8)
 
@@ -385,7 +385,10 @@ Namespace ToolInventor2025
             ' AddHandler assemblyBtn17.OnExecute, AddressOf Assembly.Buttons.Part.Ass_Part_9.OnExecute
             '  buttonsList.Add(assemblyBtn17)
 
-
+            Dim assemblyBtn28 As ButtonDefinition = controlDefs.AddButtonDefinition("Change Parameters Part", "ToolInventor2025_Assembly_Btn28", CommandTypesEnum.kShapeEditCmdType, addInClientID,
+                                                                                    Nothing, "Thay đổi màu sắc của chi tiết, thay vật liệu all", ass1SmallIcon28, ass1LargeIcon28)
+            'AddHandler assemblyBtn28.OnExecute, AddressOf Assembly.Buttons.Part.Ass_Part_10.OnExecute
+            '  buttonsList.Add(assemblyBtn28)
 #End Region
             '===============================
 

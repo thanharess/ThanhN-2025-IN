@@ -105,6 +105,8 @@ Namespace ToolInventor2025.Toolngoai
                 Sub(c) Assembly.Buttons.Part.Ass_part_5.OnExecute(c)))
             g3.Items.Add(New MenuItemDef("Ẩn all plane part",
                 Sub(c) Assembly.Buttons.Part.Ass_Part_7.OnExecute(c)))
+            g3.Items.Add(New MenuItemDef("Change Parameters Part",
+             Sub(c) Assembly.Buttons.Part.Ass_Part_10.OnExecute(c)))
             groups.Add(g3)
 
             '── 📊 Vật tư / Drawing / Frame ─────────────────
